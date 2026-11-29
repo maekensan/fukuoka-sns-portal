@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-11-29T21:06:02.253876+00:00",
+  "checkedAt": "2026-11-29T23:03:47.353985+00:00",
   "youtubeFeedsSucceeded": 8,
   "youtubeFeedsExpected": 9,
   "errors": [
     "城後 光: channel ID not found"
   ],
-  "posts": 298,
+  "posts": 299,
   "instagram": {
     "configured": true,
-    "checkedAt": "2026-11-29T21:06:04.873220+00:00",
+    "checkedAt": "2026-11-29T23:03:51.019398+00:00",
     "succeeded": 0,
     "expected": 35,
     "errors": [
