@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T22:59:22.963048+00:00",
+  "checkedAt": "2026-11-29T01:34:29.478288+00:00",
   "youtubeFeedsSucceeded": 8,
   "youtubeFeedsExpected": 9,
   "errors": [
@@ -8,7 +8,7 @@
   "posts": 298,
   "instagram": {
     "configured": true,
-    "checkedAt": "2026-11-28T22:59:31.796842+00:00",
+    "checkedAt": "2026-11-29T01:34:33.636863+00:00",
     "succeeded": 0,
     "expected": 35,
     "errors": [
