@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xタイムライン | 国民民主党 福岡県連 SNSポータル</title>
+<meta name="description" content="福岡県連の議員・候補予定者などのX投稿を公開リストでまとめて確認するページ">
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;color:#17243d;background:#f5f7fb}
+*{box-sizing:border-box}body{margin:0}a{color:#174489}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid #dce5f0;padding:18px 0}
+.brand{font-weight:900;text-decoration:none;font-size:15px}
+.hero{background:linear-gradient(118deg,#0c316b,#1b58a7);color:#fff;padding:30px 0 42px}
+.hero h1{margin:8px 0;font-size:clamp(25px,4vw,38px)}
+.hero p{color:#dce9fa;line-height:1.7}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+.nav{display:inline-block;border-radius:24px;padding:10px 15px;background:#fff;color:#164886;text-decoration:none;font-weight:700;font-size:13px}
+.nav.current{background:#174489;color:#fff}
+.layout{display:grid;grid-template-columns:minmax(0,680px) minmax(220px,1fr);gap:20px;align-items:start;margin-bottom:50px}
+.panel{background:#fff;border:1px solid #dee7f2;border-radius:14px;padding:20px;box-shadow:0 6px 20px #173b6910}
+h2{font-size:18px;margin:0 0 14px}h3{font-size:15px;margin:22px 0 10px}
+.note{font-size:13px;color:#526781;line-height:1.8;margin:10px 0 16px}
+.btn{background:#174489;color:#fff;text-decoration:none;border-radius:9px;display:inline-block;padding:12px 17px;font-size:14px;font-weight:800}
+.widget{min-height:220px;display:flex;justify-content:center;align-items:flex-start}
+.widget .twitter-timeline{display:block;width:100%;text-align:center;margin:20px auto}
+.accountLinks{display:flex;gap:8px;flex-wrap:wrap}
+.accountLinks a{font-size:12px;padding:8px;border:1px solid #d8e5f5;border-radius:7px;text-decoration:none;background:#f5f9ff}
+.small{font-size:12px;color:#64748b;line-height:1.7}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.wrap{padding:0 13px}.panel{padding:16px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a class="brand" href="./">国民民主党 福岡県連 ｜ SNSポータル</a></div></div>
+<header class="hero"><div class="wrap"><div style="font-size:12px;color:#c9ddfb">FUKUOKA SNS FEED</div><h1>Xタイムライン</h1><p>福岡県連の議員・候補予定者などの発信を、公開リストでまとめてチェック。</p></div></header>
+<main class="wrap">
+<nav aria-label="ポータル内のページ">
+<a class="nav" href="./">最新投稿・議員一覧</a>
+<a class="nav current" href="x.html" aria-current="page">Xタイムライン</a>
+</nav>
+<div class="layout">
+<section class="panel">
+<h2>公開リストの投稿</h2>
+<p class="note">X公式の埋め込み機能を利用しています。閲覧環境やX側の制限により、投稿が表示されずリンクのみとなる場合があります。</p>
+<div class="widget" id="x-widget"><a class="twitter-timeline" href="https://twitter.com/i/lists/2121071465793831152" data-height="800" data-width="620" data-theme="light" data-dnt="true" data-chrome="nofooter">福岡県連の公開Xリストを見る</a></div>
+<p class="note" id="embed-status">投稿が表示されない場合は、下のボタンからXの公開リストを直接開いてください。</p>
+<a class="btn" href="https://x.com/i/lists/2121071465793831152" target="_blank" rel="noopener noreferrer">Xの公開リストを開く ↗</a>
+</section>
+<aside class="panel">
+<h2>党公式アカウント</h2>
+<div class="accountLinks">
+<a href="https://x.com/DPFP_fukuoka" target="_blank" rel="noopener noreferrer">福岡県連 @DPFP_fukuoka ↗</a>
+<a href="https://x.com/DPFPnews" target="_blank" rel="noopener noreferrer">党公式ニュース @DPFPnews ↗</a>
+</div>
+<h3 id="account-title">議員・候補予定者のX</h3>
+<div class="accountLinks" id="accounts"><span class="small">登録アカウントを読み込み中…</span></div>
+<p class="small">この一覧はSNSポータルの登録名簿から自動反映します。Xの公開リスト自体へのメンバー追加は別途X側で行う必要があります。</p>
+</aside>
+</div>
+</main>
+<script>
+(function(){
+  var script=document.createElement('script');
+  script.async=true;script.src='https://platform.x.com/widgets.js';script.charset='utf-8';
+  script.onerror=function(){document.getElementById('embed-status').textContent='Xの埋め込みを読み込めませんでした。公開リストを直接開いてください。'};
+  document.head.appendChild(script);
+  fetch('data/people.json?t='+Date.now()).then(function(r){if(!r.ok)throw Error('people');return r.json()}).then(function(people){
+    var container=document.getElementById('accounts');container.textContent='';
+    var filtered=people.filter(function(p){return p.links&&typeof p.links.X==='string'&&/^https:\/\/(x|twitter)\.com\//.test(p.links.X)});
+    document.getElementById('account-title').textContent='議員・候補予定者のX（'+filtered.length+'人）';
+    filtered.forEach(function(p){var a=document.createElement('a');a.href=p.links.X;a.target='_blank';a.rel='noopener noreferrer';a.textContent=p.name+' ↗';container.appendChild(a)});
+  }).catch(function(){document.getElementById('accounts').textContent='アカウント一覧を読み込めませんでした。'});
+})();
+</script>
+</body></html>
