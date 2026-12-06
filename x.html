@@ -60,7 +60,7 @@ h2{font-size:18px;margin:0 0 14px}h3{font-size:15px;margin:22px 0 10px}
 <script>
 (function(){
   var script=document.createElement('script');
-  script.async=true;script.src='https://platform.x.com/widgets.js';script.charset='utf-8';
+  script.async=true;script.src='https://platform.twitter.com/widgets.js';script.charset='utf-8';
   script.onerror=function(){document.getElementById('embed-status').textContent='Xの埋め込みを読み込めませんでした。公開リストを直接開いてください。'};
   document.head.appendChild(script);
   fetch('data/people.json?t='+Date.now()).then(function(r){if(!r.ok)throw Error('people');return r.json()}).then(function(people){
