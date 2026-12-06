@@ -21,8 +21,8 @@ nav{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
 h2{font-size:18px;margin:0 0 14px}h3{font-size:15px;margin:22px 0 10px}
 .note{font-size:13px;color:#526781;line-height:1.8;margin:10px 0 16px}
 .btn{background:#174489;color:#fff;text-decoration:none;border-radius:9px;display:inline-block;padding:12px 17px;font-size:14px;font-weight:800}
-.widget{min-height:220px;display:flex;justify-content:center;align-items:flex-start}
-.widget .twitter-timeline{display:block;width:100%;text-align:center;margin:20px auto}
+.widget{display:flex;justify-content:center;align-items:flex-start;min-height:0}
+.widget .twitter-timeline{display:block;width:100%;text-align:center;margin:6px auto;padding:14px 6px;font-weight:700;background:#f5f9ff;border-radius:8px}
 .accountLinks{display:flex;gap:8px;flex-wrap:wrap}
 .accountLinks a{font-size:12px;padding:8px;border:1px solid #d8e5f5;border-radius:7px;text-decoration:none;background:#f5f9ff}
 .small{font-size:12px;color:#64748b;line-height:1.7}
@@ -40,9 +40,9 @@ h2{font-size:18px;margin:0 0 14px}h3{font-size:15px;margin:22px 0 10px}
 <div class="layout">
 <section class="panel">
 <h2>公開リストの投稿</h2>
-<p class="note">X公式の埋め込み機能を利用しています。閲覧環境やX側の制限により、投稿が表示されずリンクのみとなる場合があります。</p>
+<p class="note">X公式の埋め込みを試験運用中です。表示されない場合も、公開リストからまとめて閲覧できます。</p>
 <div class="widget" id="x-widget"><a class="twitter-timeline" href="https://twitter.com/i/lists/2121071465793831152" data-height="800" data-width="620" data-theme="light" data-dnt="true" data-chrome="nofooter">福岡県連の公開Xリストを見る</a></div>
-<p class="note" id="embed-status">投稿が表示されない場合は、下のボタンからXの公開リストを直接開いてください。</p>
+<p class="note" id="embed-status">投稿が表示されない場合は、下のボタンから公開リストを直接開けます。</p>
 <a class="btn" href="https://x.com/i/lists/2121071465793831152" target="_blank" rel="noopener noreferrer">Xの公開リストを開く ↗</a>
 </section>
 <aside class="panel">
