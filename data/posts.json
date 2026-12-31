@@ -1,5 +1,18 @@
 [
   {
+    "id": "youtube:pIawOp1tjmE",
+    "name": "大塚 弘尊",
+    "district": "福岡県議選（福岡市東区）",
+    "media": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pIawOp1tjmE",
+    "date": "2026-12-31T22:15:40Z",
+    "title": "#福岡市東区 #国民民主党 #福岡県議会 #ひろい心たかい志",
+    "text": "",
+    "image": "https://i.ytimg.com/vi/pIawOp1tjmE/hqdefault.jpg",
+    "publish": "公開",
+    "source": "youtube-rss"
+  },
+  {
     "id": "youtube:-ZWPSOYOca0",
     "name": "津曲 雄也",
     "district": "春日市議選",
@@ -3883,19 +3896,6 @@
     "title": "#小倉南区 #市議会議員 #選挙 #いずみひでお",
     "text": "",
     "image": "https://i.ytimg.com/vi/8w3YGqtyO6U/hqdefault.jpg",
-    "publish": "公開",
-    "source": "youtube-rss"
-  },
-  {
-    "id": "youtube:ZeDv1vn3BO0",
-    "name": "泉 日出夫",
-    "district": "北九州市議（小倉南区）",
-    "media": "YouTube",
-    "url": "https://www.youtube.com/watch?v=ZeDv1vn3BO0",
-    "date": "2025-01-06T01:22:23Z",
-    "title": "#小倉南区 #いずみひでお #市議会議員 #選挙",
-    "text": "",
-    "image": "https://i.ytimg.com/vi/ZeDv1vn3BO0/hqdefault.jpg",
     "publish": "公開",
     "source": "youtube-rss"
   }
