@@ -1,5 +1,18 @@
 [
   {
+    "id": "youtube:cyi_hysKz00",
+    "name": "大塚 弘尊",
+    "district": "福岡県議選（福岡市東区）",
+    "media": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cyi_hysKz00",
+    "date": "2027-01-02T14:52:45Z",
+    "title": "2027年1月2日",
+    "text": "",
+    "image": "https://i.ytimg.com/vi/cyi_hysKz00/hqdefault.jpg",
+    "publish": "公開",
+    "source": "youtube-rss"
+  },
+  {
     "id": "youtube:QxNSYisrE8M",
     "name": "許斐 亮太郎",
     "district": "衆議院議員・福岡4区（比例九州）",
@@ -3885,18 +3898,5 @@
     "image": "",
     "publish": "公開",
     "source": "instagram-business-discovery"
-  },
-  {
-    "id": "youtube:R5U2kwd7R2I",
-    "name": "泉 日出夫",
-    "district": "北九州市議（小倉南区）",
-    "media": "YouTube",
-    "url": "https://www.youtube.com/watch?v=R5U2kwd7R2I",
-    "date": "2025-01-07T00:32:22Z",
-    "title": "#小倉南区 #市議会議員 #選挙 #いずみひでお",
-    "text": "",
-    "image": "https://i.ytimg.com/vi/R5U2kwd7R2I/hqdefault.jpg",
-    "publish": "公開",
-    "source": "youtube-rss"
   }
 ]
